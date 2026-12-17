@@ -36,4 +36,4 @@ The honest reading: energy indicators alone explain only about a quarter of the 
 
 ## How to run
 
-Open `ecoopt.ipynb` in Jupyter or on Kaggle. It expects the dataset at `/kaggle/input/global-data-on-sustainable-energy/` (download "Global Data on Sustainable Energy" from Kaggle if you run it locally and point the read_csv path at it). Libraries used: pandas, numpy, matplotlib, seaborn, plotly, scikit-learn, xgboost.
+Open `ecoopt.ipynb` in Jupyter or on Kaggle. It expects the dataset at `/kaggle/input/global-data-on-sustainable-energy/` (download "Global Data on Sustainable Energy" from Kaggle if you run it locally and point the read_csv path at it). Install the libraries first with `pip install -r requirements.txt` (Python 3.10 or newer).
