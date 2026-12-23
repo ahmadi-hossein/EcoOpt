@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "EcoOpt: Global Energy Sustainability Analysis and Optimization"
+abstract: "Exploratory analysis and baseline modelling of global sustainable-energy indicators from 2000 to 2020, showing that energy indicators alone explain only about a quarter of the variance in GDP growth."
+authors:
+  - family-names: Ahmadi
+    given-names: Hossein
+repository-code: "https://github.com/ahmadi-hossein/EcoOpt"
+license: MIT
+keywords:
+  - sustainable energy
+  - SDG 7
+  - GDP growth
+  - XGBoost
+  - exploratory data analysis
+  - machine learning
